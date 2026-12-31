@@ -142,6 +142,11 @@ export function ProductShowcase() {
               <span className="image-counter" id="image-counter">
                 0{current + 1} / 0{count}
               </span>
+              <span className="dots" aria-hidden="true">
+                {products.map((item, i) => (
+                  <i key={item.slug} className={i === current ? "on" : undefined} />
+                ))}
+              </span>
               <button className="zoom-control" id="feature-zoom" type="button" aria-label="View larger product image" onClick={() => dialog.current?.showModal()}>
                 <svg viewBox="0 0 24 24" aria-hidden="true">
                   <path d="M4 10V4h6M14 4h6v6M20 14v6h-6M10 20H4v-6" fill="none" stroke="currentColor" strokeWidth="1.6" />
