@@ -83,7 +83,7 @@ export default function Home() {
       <main className="mx-auto w-full max-w-5xl px-6">
         <section className="flex flex-col items-center gap-6 py-24 text-center sm:py-32">
           <h1 className="max-w-2xl text-4xl font-bold tracking-tight sm:text-6xl">
-            Launch your next idea in minutes
+            Your next idea in minutes
           </h1>
           <p className="max-w-xl text-lg opacity-70">
             A clean starting point for your product page. Swap in your own copy
